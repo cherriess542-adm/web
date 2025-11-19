@@ -1,0 +1,106 @@
+#hello {
+    text-align:left;
+    color:blue;
+    text-decoration:dotted ;
+    text-decoration:none;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+}
+#link {
+    text-decoration: none;
+    color:black;
+}
+#hey {
+    line-height: 25px;
+
+}
+.box {
+    border: rgb(186, 182, 182) 1px solid;
+    padding: 14px;
+    background-color: rgb(250, 245, 245);
+}
+#title {
+    font-family:Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    font-style: normal;
+    font-weight:600px;
+}
+#title:hover {
+    color:rgb(80, 31, 164);
+
+}
+
+/*this is for box testing*/
+#bbg1 {
+
+     
+    padding-top:0px;
+    background: linear-gradient(to right,rgb(54, 149, 209),rgb(180, 236, 255));
+    padding: 10px;
+}
+#bbg2 {
+    padding: 10px;
+}
+.ex2 {
+
+    padding:0px;
+    border: 1px solid gray;
+     
+}
+a {
+    text-decoration: none;
+    color: rgb(37, 118, 161) ;
+}
+#btn {
+    
+    background-color: rgb(62, 105, 185);
+    border: 0px solid rgb(88, 88, 246);
+     
+    color: white;
+    width:80px ;
+    height: 30px;
+    border-radius: 50%
+}
+/*box testing in flexbos*/
+#box1 {
+    background-color: aquamarine;
+    height: 100px;
+    width: 80px;
+    font-size: 90px;
+}
+#box2 {
+    background-color: aquamarine;
+    height: 100px;
+    width: 80px;
+    font-size: 50px;
+}
+#box3 {
+    background-color: aquamarine;
+    height: 100px;
+    width: 80px;
+    font-size: 40px;
+}
+#box4 {
+    background-color: aquamarine;
+    height: 100px;
+    width: 80px;
+    font-size: 10px;
+}
+#box5 {
+    background-color: aquamarine;
+    height: 100px;
+    width: 80px;
+    font-size: 20px;
+  
+}
+.boxe {
+    display:flex;
+   
+    border: 1px black solid;
+    min-height: 500px;
+    justify-content: flex-start;
+    flex-direction:row-reverse;
+
+    
+}
+ 
+ 
